@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
   "repository": "heossihq/bee-public",
-  "generatedAt": "2026-12-05T15:57:52Z",
+  "generatedAt": "2026-12-06T15:49:48Z",
   "source": {
     "repository": "heossihq/bee",
-    "commit": "075a3f0103cd1d0e33590b315c8eff805c5bfe7c",
-    "contentDigest": "9161990bc091621f133b76df4c6eef7c5c8f5c7878530ceca009880ebe799bea"
+    "commit": "96e4a3b7895377c1c4ac06949db3995ca608d952",
+    "contentDigest": "90c4cc1f741b1049895a6d430d95a64011101d65b48627d31df96e785b3abeba"
   },
   "packages": {
     "typescript": "1.0.165",
@@ -64,7 +64,7 @@
     },
     {
       "path": "SHA256SUMS",
-      "sha256": "1b5a4bc20e8525a3d3c524ce69690314b5a844660e76ae9d6771000dbd5d7f1c"
+      "sha256": "1bf38b29d2d72e53e8c07c7e532c6f0109085fa656b7b68ce6ad9706bd7c8894"
     },
     {
       "path": "SUPPORT.md",
@@ -316,19 +316,23 @@
     },
     {
       "path": "trust/pq-register/MANIFEST.sha384",
-      "sha256": "2e7acaa17e1e3638ce66a572373172d0abf54337a0dc573db37ca01077737c83"
+      "sha256": "a46c2f29ef4491ea0e77c763344c1c653122eb137d434d6c0389dce078938dfa"
     },
     {
       "path": "trust/pq-register/bee-pq-coverage-matrix.md",
-      "sha256": "7a32515bd7c0b1942e0dc8334d899243e2ccd17e0fffbdd38b77d70ca1c69eb4"
+      "sha256": "5afd18474eb1d9461230d770c23e69bd235dbfe907916d90735d41527a3e4f49"
     },
     {
       "path": "trust/pq-register/bee-pq-register.json",
-      "sha256": "c764a768763a4cffaf37dae24ea9a8ec1715b8f81e0bbf779e0ee4833af700e0"
+      "sha256": "a9fc55ed8649cb30634fb57075e6d7b7410e2f9e44136c7ac2f3499a83729336"
     },
     {
       "path": "trust/pq-register/bee-pq-register.v0.9.10.sig.json",
       "sha256": "2f5182f7db663aeab23304d3fe8a54c4ce5adfefd13420a7835814ef4995ff07"
+    },
+    {
+      "path": "trust/pq-register/bee-pq-register.v0.9.11.sig.json",
+      "sha256": "52827c00c2e1ab58b408b655b4cb128ec8cee6b8baddf8bc5447764f12da3791"
     },
     {
       "path": "trust/pq-register/bee-pq-register.v0.9.9.sig.json",

@@ -1,12 +1,12 @@
 {
   "meta": {
     "register_name": "Bee post-quantum coverage register",
-    "product": "Bee — The Progressive Intelligence Engine (bee.heossi.com)",
+    "product": "Bee: Quantum Intelligence (bee.heossi.com)",
     "operator": "HEOSSI (Pte.) Ltd., Singapore, UEN 202532790K",
-    "version": "0.9.10",
-    "date": "2026-11-18",
+    "version": "0.9.11",
+    "date": "2026-12-06",
     "claim": "Bee provides post-quantum protection across its stored-data lifecycle and every transport hop between Bee clients and the Bee platform — with the exact scope published in this register, every covered mechanism continuously probed in production, and independent verification available to anyone.",
-    "predecessor_hash": "sha384:52d3e76d287fea787aaa51be7cb45c9eb080e489096b2d9efe8dbb748cb518a8648a7553656b03ff596e96670ce8366e",
+    "predecessor_hash": "sha384:f0f314a95dbc8d246aef0a021cbeeaa8a60300344e5da2c45e1e8599597010b26a4db23874ad0292cf25f92e737b1a4a",
     "chain_policy": "The canonical hash chain begins at 0.9.2, the first version to exist in canonical JSON form; 0.9.0 and 0.9.1 were prose drafts and are recorded in the changelog only, without hashes. ML-DSA signatures begin at the PG-8 key ceremony: every version from the ceremony onward carries a detached signature envelope; 0.9.x versions before the ceremony are hash-chained but unsigned drafts.",
     "disclosure_policy": {
       "internal_downgrade": "immediate",
@@ -429,8 +429,8 @@
     {
       "id": "R-12",
       "flow": "Audit records and per-response inference receipts",
-      "status": "covered",
-      "mechanism": "ML-DSA-signed event at response time (synchronous); at-least-once delivery via transactional outbox; anchored into ML-DSA-signed Merkle checkpoints. Receipt states: signed (immediate) and anchored (SLO: 99.9% within 5 minutes). Receipt content commitments are salted per-tenant HMACs, not bare hashes, so a low-entropy prompt cannot be confirmed by dictionary attack against a receipt; receipt identifiers are non-sequential and the public verifier is rate-limited and non-enumerable. Each receipt embeds the register version in force at issue time.",
+      "status": "partial",
+      "mechanism": "ML-DSA-signed event at response time (synchronous); the signed receipt is stored and can be verified at issue. Receipt content commitments are salted per-tenant HMACs, not bare hashes, so a low-entropy prompt cannot be confirmed by dictionary attack against a receipt; receipt identifiers are non-sequential and the public verifier is rate-limited and non-enumerable. Each receipt embeds the register version in force at issue time. Anchoring into an external ML-DSA-signed Merkle checkpoint has not succeeded since 2026-08-26: receipts issued since then are signed but not anchored. No anchoring SLO is offered until anchoring resumes and its cadence is measured.",
       "key_holder": "platform",
       "tiers": "Signed audit: Brood+; receipts: Swarm/Hive+",
       "effective_phase": "B",
@@ -439,7 +439,7 @@
         "P-05"
       ],
       "qualifiers": [
-        "The 5-minute anchoring SLO is provisional: it has not yet been verified against the audit service's actual Merkle checkpoint cadence. PG-5 closure includes measuring the checkpoint interval; the SLO published at v1.0 is the measured, cadence-derived figure, and P-05 enforces whatever number is published."
+        "Partial because external anchoring is not working: on 2026-11-29, 134 receipts were anchored and 566 were signed and waiting, and the last anchoring was on 2026-08-26. The anchoring job stays failing while receipts are overdue, so the gap cannot be hidden. The row returns to covered only when anchoring resumes and P-05 measures a published cadence."
       ],
       "evidence": [
         {
@@ -528,8 +528,8 @@
     {
       "id": "R-15",
       "flow": "BYOK migration and crypto-shredding",
-      "status": "covered",
-      "mechanism": "On upgrade, per-object DEKs are re-wrapped under the customer's QNSI KEK (data is never re-encrypted); the platform KEK is schedule-destroyed; an ML-DSA-signed migration attestation (key IDs, object counts, timestamps) enters the audit ledger. Offboarding: KEK destruction is cryptographic erasure, with signed destruction attestation covering primary stores and backups (R-08).",
+      "status": "partial",
+      "mechanism": "On account or workspace deletion, stored content is deleted and the tenant's key ids, including rotated-away keys, are queued for revocation at the key service. The queue is drained by an operator-run job, not on a schedule. Cryptographic erasure, migration to a customer-held key and a signed destruction attestation are not yet available.",
       "key_holder": "customer",
       "tiers": "Hive / Swarm / Enclave",
       "effective_phase": "C",
@@ -558,9 +558,9 @@
         }
       ],
       "qualifiers": [
-        "Custody semantics, stated precisely: while Bee serves the tenant, Bee holds a customer-revocable wrap/unwrap entitlement on the customer's KEK and can therefore decrypt tenant data in the course of providing the service — inference requires it. The guarantee is not that HEOSSI can never read the data; it is that the customer can revoke or destroy the key unilaterally at any moment, after which the data is unreadable to HEOSSI — including support, including backups — with no recovery path."
+        "Partial because the covered mechanism is not built: there is no scheduled key destruction, no migration to a customer-held KEK and no signed migration or destruction attestation. Revoking a key at the key service marks it revoked; it is not a verified wipe. While Bee serves a tenant, Bee can decrypt that tenant's data in the course of providing the service."
       ],
-      "notes": "Destruction executes only after the retention / legal-hold check in the offboarding runbook: destruction is blocked while a documented legal hold is active, and every destruction records the hold-check result in the attestation, so crypto-shredding is never spoliation."
+      "notes": "When key destruction ships, it will run only after the retention and legal-hold check in the offboarding runbook, and each destruction will record that check, so crypto-shredding is never spoliation."
     },
     {
       "id": "R-16",
@@ -945,6 +945,18 @@
       "changes": [
         "R-06 corrected to the shipped mechanism: Bee encrypts each conversation embedding with AES-256-GCM under a per-tenant search key (a random data-encryption key wrapped by the tenant KEK through QNSI) and stores only ciphertext in its own database; vectors are ranked in application memory (R-07). The earlier text citing SSE-X-backed vector index encryption and the QNSI capabilities link were removed because Bee no longer stores vectors in QNSI search indexes.",
         "predecessor_hash is the canonical SHA-384 of 0.9.9."
+      ]
+    },
+    {
+      "version": "0.9.11",
+      "date": "2026-12-06",
+      "changes": [
+        "R-12 downgraded from covered to partial: receipts are signed at response time, but external Merkle anchoring has not succeeded since 2026-08-26 (2026-11-29: 134 anchored, 566 signed and waiting). The provisional 5-minute anchoring SLO is withdrawn.",
+        "R-15 downgraded from covered to partial: no implementation of scheduled KEK destruction, customer-held KEK migration or signed migration and destruction attestation exists. Deletion queues key revocation, drained by an operator-run job.",
+        "These downgrades are published later than the 72-hour disclosure limit in meta.disclosure_policy: the evidence was gathered on 2026-11-29 and 2026-11-30.",
+        "R-12 re-confirmed on 2026-12-06 before signing: every production run of the receipt-anchoring job in the preceding 30 minutes returned HTTP 500, the job's overdue-or-failed state.",
+        "meta.product updated to the current product name.",
+        "predecessor_hash is the canonical SHA-384 of 0.9.10."
       ]
     }
   ]
