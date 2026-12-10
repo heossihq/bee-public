@@ -108,7 +108,7 @@ The files in this repository are Apache-2.0 licensed. Bee's model engine, orches
 - SDK, MCP, contract, or example defect: [open an issue](https://github.com/heossihq/bee-public/issues)
 - Product or account support: [bee.heossi.com/contact](https://bee.heossi.com/contact)
 - Vulnerability disclosure: `bee-security@heossi.com`; see [SECURITY.md](./SECURITY.md)
-- Service health: [status](https://bee.heossi.com/status) · [changelog](https://bee.heossi.com/changelog) · [roadmap](https://bee.heossi.com/roadmap)
+- Service health: [status](https://bee.heossi.com/status) · [changelog](https://bee.heossi.com/changelog) · [capabilities](https://bee.heossi.com/capabilities)
 
 ## Contributing
 

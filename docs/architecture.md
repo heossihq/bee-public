@@ -64,7 +64,7 @@ sequenceDiagram
 | Bee hosted cloud | Live | Multi-tenant service with logical tenant isolation, operated by HEOSSI |
 | Bee Regulated Cloud | Customer-scoped | Placement and controls are defined for the engagement |
 | Bee Enclave | Customer-scoped | Dedicated customer boundary defined by contract and deployment manifest |
-| Broader self-hosted or air-gapped operation | Roadmap | Availability must not be inferred before a specific architecture is confirmed |
+| Broader self-hosted or air-gapped operation | Not available today | Availability must not be inferred before a specific architecture is confirmed |
 
 Public service endpoints use TLS 1.3. Post-quantum transport is a separately
 scoped Enclave control and is not implied for every public connection. The

@@ -1,5 +1,7 @@
 # @heossihq/bee
 
+## 1.0.166 - Unreleased
+
 ## 1.0.165
 
 ### Patch changes

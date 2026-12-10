@@ -53,8 +53,8 @@ Naming note: all public identifiers use final FIPS nomenclature (ML-KEM-768, not
 
 - **Covered** — the mechanism is live for the stated tiers, evidence is linked, and the row is bound to a production probe.
 - **Partial** — a defined subset is protected; the unprotected remainder and its closure path are stated in the same row. Partial is a precise engineering status, not a hedge. Probes for Partial rows activate when the row's gate closes.
-- **Excluded** — outside the claim. The reason is stated; where a closure exists on the roadmap, the phase is named. Permanent exclusions are boundary statements — honesty about the boundary is the point of this register.
-- **Effective** — the build phase (A–D, per the integration plan) at which the row's status holds, with the row's publication gate where one applies. Later-phase rows are roadmap and are labeled as such wherever this claim is marketed.
+- **Excluded** — outside the claim. The reason is stated; where a closure is planned, the phase is named. Permanent exclusions are boundary statements — honesty about the boundary is the point of this register.
+- **Effective** — the build phase (A–D, per the integration plan) at which the row's status holds, with the row's publication gate where one applies. Later-phase rows are not available today and are labeled as such wherever this claim is marketed.
 - **Probe** — the P-ID from §9 continuously verifying the row. A row cannot carry Covered status without a probe.
 - **Qualifiers** — honest constraints on a status, rendered with the row itself, never footnoted away. A qualifier bounds the claim; it does not soften it.
 

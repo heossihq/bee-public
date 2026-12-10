@@ -16,7 +16,7 @@ qualification.
 | What post-quantum claims are released? | [Signed PQ coverage register](../trust/pq-register/) | Coverage is limited to the register's named paths and must not be generalized |
 | How is the export traced and checked? | [`MANIFEST.json`](../MANIFEST.json), [`SHA256SUMS`](../SHA256SUMS), and [`SBOM.spdx.json`](../SBOM.spdx.json) | The SBOM is package-level and does not describe private deployment infrastructure |
 | How are vulnerabilities reported? | [`SECURITY.md`](../SECURITY.md) | Customer incident procedures and contractual notification terms are engagement-specific |
-| What is live now? | [Status](https://bee.heossi.com/status), [changelog](https://bee.heossi.com/changelog), and [roadmap](https://bee.heossi.com/roadmap) | Roadmap statements are not present-tense availability claims |
+| What is live now? | [Status](https://bee.heossi.com/status), [changelog](https://bee.heossi.com/changelog), and [capability register](https://bee.heossi.com/capabilities) | Capabilities marked not available today are not availability claims |
 
 ## Evidence levels
 

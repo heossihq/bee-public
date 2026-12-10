@@ -24,4 +24,4 @@ flowchart LR
 Cross-member shared context is not implied by basic tenant retrieval. Current
 availability and product limitations remain published in the
 [enterprise centre](https://bee.heossi.com/enterprise) and
-[roadmap](https://bee.heossi.com/roadmap).
+[capability register](https://bee.heossi.com/capabilities).

@@ -95,7 +95,7 @@ def render_matrix(register: dict) -> str:
         if r.get("gate"):
             effective += f" (gate {r['gate']})"
         if r["status"] == "excluded" and r.get("closure"):
-            effective = "Permanent" if r["closure"] == "permanent" else f"{r['closure']} (roadmap)"
+            effective = "Permanent" if r["closure"] == "permanent" else f"{r['closure']} (planned)"
         rows.append([
             r["id"],
             r["flow"],
