@@ -1,16 +1,16 @@
 {
   "schemaVersion": 1,
   "repository": "heossihq/bee-public",
-  "generatedAt": "2026-12-10T12:23:00Z",
+  "generatedAt": "2026-12-13T09:39:58Z",
   "source": {
     "repository": "heossihq/bee",
-    "commit": "45fe33626111af36120b8f203d9dd428ce387f14",
-    "contentDigest": "b8777789233be6e696321c2474910171fd8ffec7d84fa099f86616ed70cc95e6"
+    "commit": "dab691780e4685aff7011b5018e1698e264a1955",
+    "contentDigest": "fea266489867617ec3dda3a4b4c92149d76a7732c8ddb55ecbb410a37cb1142f"
   },
   "packages": {
-    "typescript": "1.0.166",
-    "python": "1.0.166",
-    "mcp": "1.0.166",
+    "typescript": "1.0.170",
+    "python": "1.0.170",
+    "mcp": "1.0.170",
     "vscodeExtension": "1.0.165"
   },
   "files": [
@@ -44,11 +44,11 @@
     },
     {
       "path": "PACKAGE-INDEX.json",
-      "sha256": "c29c8a6c75cd5cb35a1830b3c2df0b94e013c5bf044c1db7e0e12f823f208ea6"
+      "sha256": "0d2a121018dd8894d3e09c583512a60366087c9e6b486cef5e978388dcaf7595"
     },
     {
       "path": "PACKAGES.md",
-      "sha256": "db652e68380fd58caaa3af176fc14ea1bc82fbc3eb6f65b0e6add13ce480a0e6"
+      "sha256": "e408c7dde55908bef2fbfd8ffa5c47c0527bd2dfcdce1409ba91507714c3a75a"
     },
     {
       "path": "README.md",
@@ -56,7 +56,7 @@
     },
     {
       "path": "SBOM.spdx.json",
-      "sha256": "b3c3860b0c4a79f05536aa01478cfff7b8e1fdf26217fab5fcb6adc4f800266b"
+      "sha256": "f81289b6947d021439385ff76a2f463f23dc811064ad7695463e0197dc37f019"
     },
     {
       "path": "SECURITY.md",
@@ -64,7 +64,7 @@
     },
     {
       "path": "SHA256SUMS",
-      "sha256": "6256dc70a33d4381a4feba50e7d03a6a25080878cccc65958cba0b794a636dfe"
+      "sha256": "d0851f3d82e7ab48781c6bcbbd8f40ffe061cd8ddde72cf4aeefc0e944609a95"
     },
     {
       "path": "SUPPORT.md",
@@ -176,19 +176,19 @@
     },
     {
       "path": "sdks/python/README.md",
-      "sha256": "3c553fa3085bf419e0abe49c9bcbb653993b2df7b1bb7950993ee9d85bc7bc2c"
+      "sha256": "b10491600772228ae21931ca84a3c9dd2a987c4f5260305294069e236a123b66"
     },
     {
       "path": "sdks/python/bee_sdk/__init__.py",
-      "sha256": "626ea79fa5dda6cacc7cf05d88faec70ee541df26aad94222b7322589d6b264c"
+      "sha256": "d36f165fe810ea780aafc7e91184592da5a7894b0f810f94aa539f9cc258b539"
     },
     {
       "path": "sdks/python/bee_sdk/client.py",
-      "sha256": "ca2c2c055c7cc3e4d1627e3c715a5c48ca91a1c16a103a5e018bb765935fc10c"
+      "sha256": "1284de516211ec4157e5deb197b96aae1ca68a352f2a66ec5876c87b75842d09"
     },
     {
       "path": "sdks/python/bee_sdk/mcp.py",
-      "sha256": "3a97675c38a782c4021146ab2aca2fe28cd2f6bf29074ca1f6e0778266dbc021"
+      "sha256": "2d1e3ad7e6492128a168088ded0d5912af7345547994b429c883dc1192a9d99e"
     },
     {
       "path": "sdks/python/bee_sdk/quantum_local.py",
@@ -204,11 +204,11 @@
     },
     {
       "path": "sdks/python/mcpb/manifest.json",
-      "sha256": "0220fb22c4d4a698da3906ed3dbb20383d0bb25898f6a3bbab15711a90e3baf2"
+      "sha256": "74ad8ea5b16c4ccb4b2d9ed4a7f76cc07f2094e2a1d7c7aef5f3bea52990d3e4"
     },
     {
       "path": "sdks/python/mcpb/pyproject.toml",
-      "sha256": "ea867ec6c55806dd4646a9f64589e999ea1076ddac5e964f265a1ae4fb3c330d"
+      "sha256": "421e92d31aedc14831b24f885c47a283adef8d4f14d01721ab4662c9d80eeca1"
     },
     {
       "path": "sdks/python/mcpb/src/server.py",
@@ -216,11 +216,11 @@
     },
     {
       "path": "sdks/python/pyproject.toml",
-      "sha256": "143471f31a6a106cf8e0705a73b2e9f4a7a00f6af42862c6b1db67fb0d558473"
+      "sha256": "dc269b457b337dbd1b1c96d087b25acb05a50adb33eb21d117cea73ab78f858a"
     },
     {
       "path": "sdks/python/server.json",
-      "sha256": "7f518648b42ad74e314c320b9f18cb0cb3c4f8fdccda74acbc35d4450b7977e2"
+      "sha256": "5a940a0d7cff0ad8c4faba43af5436bf2a75bbea9b3e9a8cf908f24519fcc033"
     },
     {
       "path": "sdks/python/tests/test_client_domain.py",
@@ -248,7 +248,7 @@
     },
     {
       "path": "sdks/typescript/CHANGELOG.md",
-      "sha256": "cbf3f002c39a0d84a2fc853288ca06503b9f1f376d4d5e9eb782c1563cf35fdc"
+      "sha256": "f4232ae0a468726a579b35ff997c53bfe8a91e5117a5eb0afdf9c5c26cc77266"
     },
     {
       "path": "sdks/typescript/LICENSE",
@@ -260,11 +260,11 @@
     },
     {
       "path": "sdks/typescript/package-lock.json",
-      "sha256": "78905eeb7b0e21b2eb7f4c0779748ffdcd5df08005ff0523bd3d4768ad41593c"
+      "sha256": "ccf28cbabf5b0a967f3e666ccce5f4de19b7c9c104ef5745cad8d55086040e47"
     },
     {
       "path": "sdks/typescript/package.json",
-      "sha256": "938f293f362e2aedd8a33e5b8566d80ee3d79f0969f3b3b64fee356878356e75"
+      "sha256": "f19bed265849a8d25d7b0e8da72e41eba4cea7bfb0e3c44dc6688a35b9abe92b"
     },
     {
       "path": "sdks/typescript/src/client.ts",
