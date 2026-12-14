@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
   "repository": "heossihq/bee-public",
-  "generatedAt": "2026-12-14T11:38:16Z",
+  "generatedAt": "2026-12-14T17:17:46Z",
   "source": {
     "repository": "heossihq/bee",
-    "commit": "81ea6943c2c38055333c5d3edb7570205ffb6d1b",
-    "contentDigest": "a66937be9000c9d5a74929c0419130225f34e5ed1a37e8d0b042a88e81bd9878"
+    "commit": "0b90388bf281063f1c335aadadb427ef8db6df8f",
+    "contentDigest": "2d10ce5e40961328a27f1d4adc400466fef32f39cc7b81cd3642353c16eb509d"
   },
   "packages": {
     "typescript": "1.0.172",
@@ -60,15 +60,15 @@
     },
     {
       "path": "SECURITY.md",
-      "sha256": "3b40c1c8cc7048d9d803b6f57d536d5c6a6e37bea4e3998b0837afe0ba327826"
+      "sha256": "fb1ab1da4cf7dd385ec14bcb6d849d72b4cf65bc45b370b7b469cbe82b33d2de"
     },
     {
       "path": "SHA256SUMS",
-      "sha256": "05130ff15517d7ca080e80b35879af35123b0692a9d30706bad5a8b5798d2438"
+      "sha256": "17a807da33638ae07ac8ad58f5f0e9e4b5c430607322148ae6a955da3d6a0aca"
     },
     {
       "path": "SUPPORT.md",
-      "sha256": "6769318f23aa07f93f730c77c37b2cd812e101af9ecc5f1bcc08aee7a0ba4e9e"
+      "sha256": "c50792dc155d0dc4ee025d09a0e19549685e11d3ef1b7e64964af7f5fcbe17de"
     },
     {
       "path": "api/openapi.json",
