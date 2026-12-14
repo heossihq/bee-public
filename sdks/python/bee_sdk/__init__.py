@@ -60,7 +60,7 @@ from .types import (
     QuantumReasoningRealRequestStatus,
 )
 
-__version__ = "1.0.171"
+__version__ = "1.0.172"
 __all__ = [
     "Bee",
     "AsyncBee",

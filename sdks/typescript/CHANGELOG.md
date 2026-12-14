@@ -1,5 +1,19 @@
 # @heossihq/bee
 
+## 1.0.172 - 2026-12-14
+
+### Highlights
+
+- **Version alignment.** Version 1.0.172 of the Bee TypeScript SDK contains no functional changes. It is published so that every Bee distribution carries the same version number.
+
+### Security
+
+- This release contains no security-relevant changes to the Bee TypeScript SDK.
+
+### Upgrade and compatibility
+
+- No configuration or code changes are required to upgrade from 1.0.165.
+
 ## 1.0.171 - 2026-12-14
 
 ### Highlights
