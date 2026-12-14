@@ -42,7 +42,7 @@
       "role": "proprietary-vscode-extension",
       "source": null,
       "sourceAvailability": "proprietary",
-      "version": "1.0.165"
+      "version": "1.0.172"
     },
     {
       "ecosystem": "Open VSX",
@@ -53,7 +53,7 @@
       "role": "proprietary-vscode-extension",
       "source": null,
       "sourceAvailability": "proprietary",
-      "version": "1.0.165"
+      "version": "1.0.172"
     }
   ],
   "canonicalSource": "https://github.com/heossihq/bee-public",
